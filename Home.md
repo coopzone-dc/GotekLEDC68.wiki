@@ -44,7 +44,9 @@ The library contains the following public functions:
 Low level library access.
 
 > **void writeByte(int8_t wr_data)**;// Primitive low level send a command
+
 > **void start(void);**//Primitive send start bits, used with writeByte
+
 > **void stop(void);** //Primitive send stop bits, used with writeByte
 
 Main functions
