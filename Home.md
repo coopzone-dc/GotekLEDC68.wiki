@@ -10,26 +10,11 @@ Connections to the board are (veiwed from the rear):
 
 ![LEDC68 Pinout](https://github.com/coopzone-dc/GotekLEDC68/blob/master/docs/LEDC68-pin.png)
 
-<pre>
-!----------------------------!
-! x1 x3  c                   !
-!        c                   !
-! x2 x4  c                   !
-!                            !
-! !--------|                 !
-! ! TM1651 !                 !
-! !--------|                 !
-!----------------------------!
-
-x1=clk
-x2=dio
-x3=GND
-x4=+5v (3.3-5v)
-</pre>
-
 Once you install the library zip file (i.e. unzip it in your Arduino/libraries folder) you will be able to use the library by using the Sketch/include library menu. See the examples included from the "file/examples/GotekLEDC68" folder.
 
-The examples don't show the use of the displayDP(uint8_t dp) function, it's not of much use - i can only get it to turn on/off the decimal point(s) together not independent of each other. It appears from the circuit diagram that this is the only way to use them?
+The examples don't show the use of the displayDP(uint8_t dp) function, it's not of much use - i can only get it to turn on/off the decimal point(s) together not independent of each other. It appears from the circuit diagram that this is the only way to use them? This is the circuit and as you can see the DP is connected to the same output as the bottom segment.
+
+![LEDC68 Circuit](https://github.com/coopzone-dc/GotekLEDC68/blob/master/docs/LEDC68.png)
 
 
 The library contains the following public functions:
