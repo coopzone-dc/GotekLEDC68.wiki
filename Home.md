@@ -36,22 +36,22 @@ The library contains the following public functions:
 
 **TM1651(uint8_t, uint8_t);** // Set up a new instance to use in your sketch.
 
-Create an instance with
-TM1651 NAME(CLK,DIO);
+> Create an instance with
+> TM1651 NAME(CLK,DIO);
 
-Where CLK and DIO are the pin number used for this instance, you can create different instances using a different NAME. Each can have different pins, so you can drive several display modules if needed.
+> Where CLK and DIO are the pin number used for this instance, you can create different instances using a different NAME. Each can have different pins, so you can drive several display modules if needed.
 
 Low level library access.
 
-**void writeByte(int8_t wr_data)**;// Primitive low level send a command
-**void start(void);**//Primitive send start bits, used with writeByte
-**void stop(void);** //Primitive send stop bits, used with writeByte
+> **void writeByte(int8_t wr_data)**;// Primitive low level send a command
+> **void start(void);**//Primitive send start bits, used with writeByte
+> **void stop(void);** //Primitive send stop bits, used with writeByte
 
 Main functions
 
 **void displayNum(pos, num)**;// Display a number/character
 
-You can use this function to set any digit (pos numbered 0-2 from left to right) to any number typically 0-9. You can also use 10-15 for digits A-F, or in other words HEX numbers. There are also special shapes starting at number 16 onwards illustrated below.
+> You can use this function to set any digit (pos numbered 0-2 from left to right) to any number typically 0-9. You can also use 10-15 for digits A-F, or in other words HEX numbers. There are also special shapes starting at number 16 onwards illustrated below.
 
 **void displayInteger(num)**;// Display a number 0-999
 
@@ -59,19 +59,19 @@ Display a normal numeric value from 0 - 999
 
 **void displayDP(uint8_t pos)**;
 
-This will turn the Decimal point on/off, however it does not really work. Due the the way the hardware is wired. I have left this in the library for future use. It currently turns the last two dots on/off no way to distinguish them.
+> This will turn the Decimal point on/off, however it does not really work. Due the the way the hardware is wired. I have left this in the library for future use. It currently turns the last two dots on/off no way to distinguish them.
 
 **void displayClear(void)**;
 
-Resets the display to 000, with no decimal point.
+> Resets the display to 000, with no decimal point.
 
 **void displaySet(uint8_t = BRIGHT_TYPICAL)**;
 
-Turns the display on with a brightness level of N, 0-7 0=dim 7= bright
+> Turns the display on with a brightness level of N, 0-7 0=dim 7= bright
 
 **void displayOff()**;
 
-Blanks the display, turns it off
+> Blanks the display, turns it off
 
 
 Have fun.
