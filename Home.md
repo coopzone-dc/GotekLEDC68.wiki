@@ -61,4 +61,44 @@ Display a normal numeric value from 0 - 999
 > Blanks the display, turns it off
 
 
+**Special Characters **
+<pre>
+...
+. .
+...
+. . Decimal 16
+... All off, blank character
+
+...
+. .
+***
+* * Decimal 17
+*** Lower part of display zero
+
+***
+* *
+***
+. . Decimal 18
+... Upper part of display zero
+
+***
+. .
+...
+. . Decimal 19
+... Top line
+
+...
+. .
+***
+. . Decimal 20
+... Midle line
+
+...
+. .
+...
+. . Decimal 21
+*** Lower line
+</pre>
+
+
 Have fun.
